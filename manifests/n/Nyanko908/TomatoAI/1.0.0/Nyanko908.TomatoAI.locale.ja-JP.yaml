@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: Nyanko908.TomatoAI
+PackageVersion: 1.0.0
+PackageLocale: ja-JP
+Publisher: Nyanko908
+PackageName: Tomato AI
+PackageUrl: https://cloud-tomatoclip.web.app
+License: Proprietary
+ShortDescription: 海外バズり動画を解説つきYouTube Shortsに自動変換するAIエディター（ローカルエージェント）。
+Tags:
+  - video-editing
+  - ai
+  - youtube-shorts
+  - automation
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
